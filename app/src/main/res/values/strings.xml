@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Tip Master</string>
+    <string name="app_icon">Иконка приложения</string>
+    <string name="bill_amount">Сумма чека</string>
+    <string name="tips">Чаевые:</string>
+    <string name="split_count">На сколько человек: 1</string>
+    <string name="split_count_format">На сколько человек: %d</string>
+    <string name="total_per_person">Итого с человека:</string>
+    <string name="share_results">Поделиться результатами</string>
+</resources>
